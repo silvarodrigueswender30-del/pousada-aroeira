@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pousadarecantodaaroeira.com.br/sitemap.xml

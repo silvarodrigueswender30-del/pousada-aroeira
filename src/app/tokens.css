@@ -1,0 +1,59 @@
+/* Design Tokens — Pousada Recanto da Aroeira (Paleta A Oficial + Fundo Branco #FFFFFF + Tipografia Opção B) */
+
+:root {
+  /* Fundo principal & Superfícies */
+  --color-bg: #FFFFFF;             /* fundo principal da página */
+  --color-surface: #F5F1E8;        /* Off-white: cards, blocos alternados e campos */
+  --color-surface-elevated: #FBF9F4; /* card elevado sobre seção Off-white */
+
+  /* Paleta A Oficial (sem âmbar nem azul) */
+  --color-verde: #354638;
+  --color-verde-deep: #263329;     /* shade derivado de #354638 (rodapé/preloader) */
+  --color-verde-soft: #435747;     /* tint derivado de #354638 (hover) */
+  --color-oliva: #78836B;          /* apenas títulos >=24px, ícones, linhas e fundos */
+  --color-oliva-text: #55614C;     /* shade derivado de #78836B com contraste >=5.5:1 para labels pequenos */
+  --color-oliva-soft: #E5E7DF;     /* tint claro derivado de #78836B */
+  --color-areia: #D8C9AE;          /* botões CTA em seção escura + texto sobre verde */
+  --color-areia-light: #EAE0CE;    /* tint derivado de #D8C9AE (hover em seção escura) */
+  --color-offwhite: #F5F1E8;       /* cor de superfície / texto claro sobre verde */
+  --color-terra: #473B32;          /* texto secundário/corpo com alto contraste */
+  --color-border: #E5DCCB;         /* borda suave derivada de Areia #D8C9AE sobre branco */
+  --color-border-strong: #D8C9AE;  /* borda Areia para hover e destaque */
+  --color-border-dark: rgba(216, 201, 174, 0.24);
+
+  /* Tipografia (EB Garamond + Jost — Self-hosted) */
+  --font-display: var(--font-eb-garamond), "EB Garamond", Georgia, serif;
+  --font-body: var(--font-jost), "Jost", system-ui, sans-serif;
+  --font-accent: var(--font-eb-garamond), "EB Garamond", Georgia, serif;
+
+  /* Espaçamento, Margem Lateral Full-Bleed & Raios */
+  --page-gutter-mobile: 12px;
+  --page-gutter-desktop: 16px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-hero-mobile: 20px;
+  --radius-hero-desktop: 28px;
+  --radius-pill: 9999px;
+
+  /* Sombras sutis derivadas do Verde/Terra para separação sobre #FFFFFF */
+  --shadow-card: 0 6px 20px rgba(53, 70, 56, 0.06), 0 1px 2px rgba(71, 59, 50, 0.04);
+  --shadow-float: 0 16px 40px rgba(38, 51, 41, 0.14);
+
+  /* Sistema Único de Botões & Alvos de Toque (Apple HIG >=44px / WCAG 2.2) */
+  --touch-min: 44px;
+  --btn-height-md: 48px;
+  --btn-height-lg: 52px;
+  --btn-radius: 9999px;
+  --btn-tracking: 0.14em;
+
+  /* Durações & Easings (medidos em ANIMACOES.md + emil-design-eng) */
+  --dur-preloader-wipe: 350ms;
+  --dur-hero-line: 400ms;
+  --dur-stagger-hero: 200ms;
+  --dur-odometer: 750ms;
+  --dur-accordion: 360ms;
+  --dur-hover: 200ms;
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
