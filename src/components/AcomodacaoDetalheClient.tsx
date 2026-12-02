@@ -762,6 +762,12 @@ export function AcomodacaoDetalheClient({ item }: { item: AcomodacaoDetalhe }) {
             <span>© {new Date().getFullYear()} Pousada Recanto da Aroeira</span>
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
               <span>Nota 5,0 ★ no Google Maps · Perequê-Açu, Ubatuba - SP</span>
+              <Link href="/politica-de-privacidade" className="hover:text-[var(--color-areia)] transition-colors">
+                Privacidade
+              </Link>
+              <Link href="/termos-de-uso" className="hover:text-[var(--color-areia)] transition-colors">
+                Termos
+              </Link>
               <a
                 href="https://www.offdata.digital/"
                 target="_blank"

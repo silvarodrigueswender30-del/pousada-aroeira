@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { EB_Garamond, Jost } from "next/font/google";
 import "./globals.css";
+import { SiteTrustWidgets } from "@/components/SiteTrustWidgets";
 import { SITE_CONFIG, WHATSAPP_DISPLAY } from "@/lib/site-config";
 
 export const viewport: Viewport = {
@@ -26,6 +27,9 @@ const jost = Jost({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
+  alternates: {
+    canonical: "/",
+  },
   title: "Pousada no Perequê-Açu, Ubatuba | Pousada Recanto da Aroeira",
   description:
     "Pousada familiar perto da Praia do Perequê-Açu em Ubatuba - SP. Suítes para 2 e 4 pessoas e apartamento para até 10 hóspedes, com estacionamento privativo, Wi-Fi e nota 5,0 no Google. Reserve direto no WhatsApp sem taxas.",
@@ -146,7 +150,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        {children}
+        <SiteTrustWidgets />
+      </body>
     </html>
   );
 }

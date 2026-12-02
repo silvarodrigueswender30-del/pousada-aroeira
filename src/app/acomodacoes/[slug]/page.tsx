@@ -23,6 +23,9 @@ export async function generateMetadata({
   return {
     title: `${item.titulo} no Perequê-Açu, Ubatuba | Pousada Recanto da Aroeira`,
     description: `${item.destaqueResumo} Estacionamento privativo, Wi-Fi gratuito e reserva direta pelo WhatsApp em Ubatuba - SP.`,
+    alternates: {
+      canonical: `/acomodacoes/${slug}`,
+    },
     openGraph: {
       title: `${item.titulo} em Ubatuba | Pousada Recanto da Aroeira`,
       description: item.destaqueResumo,

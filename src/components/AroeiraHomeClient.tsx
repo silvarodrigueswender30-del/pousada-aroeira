@@ -2367,6 +2367,12 @@ export function AroeiraHomeClient() {
             <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
               <span>Perequê-Açu · Ubatuba - SP</span>
               <span>Nota 5,0 ★ no Google Maps</span>
+              <Link href="/politica-de-privacidade" className="hover:text-[var(--color-areia)] transition-colors">
+                Privacidade
+              </Link>
+              <Link href="/termos-de-uso" className="hover:text-[var(--color-areia)] transition-colors">
+                Termos
+              </Link>
               <a
                 href="https://www.offdata.digital/"
                 target="_blank"
