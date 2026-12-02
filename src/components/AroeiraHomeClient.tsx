@@ -44,7 +44,7 @@ import { ReviewModeToggle } from "./ReviewModeToggle";
 gsap.registerPlugin(ScrollTrigger);
 
 const STATEMENT_WORDS =
-  "Acolhimento familiar, limpeza elogiada nota máxima no Google e localização prática no Perequê-Açu — a poucos passos de mercado, lojas e da praia.".split(
+  "Pousada familiar no Perequê-Açu em Ubatuba, com limpeza nota 5,0 no Google, estacionamento privativo e acesso fácil à praia, mercado e lojas.".split(
     " "
   );
 
@@ -1100,7 +1100,7 @@ export function AroeiraHomeClient() {
                 />
 
                 <p className="hero-stagger hero-stagger-3 text-sm sm:text-[15px] font-normal leading-[1.6] tracking-[0.01em] text-[#F5F1E8]/85 max-w-[32ch] sm:max-w-[42ch]">
-                  Hospedagem familiar perto da praia, com estacionamento privativo e reserva direta.
+                  Pousada perto da praia em Ubatuba, com estacionamento privativo e reserva direta.
                 </p>
               </div>
 
@@ -1410,7 +1410,7 @@ export function AroeiraHomeClient() {
               </div>
               <div className="lg:col-span-5 lg:flex lg:justify-end">
                 <p className="text-sm sm:text-[15px] text-[#F5F1E8]/78 max-w-[38ch] lg:text-right leading-relaxed">
-                  Escolha a categoria ideal para sua viagem a Ubatuba e consulte disponibilidade direto pelo WhatsApp.
+                  Escolha sua suíte ou apartamento em Ubatuba e consulte disponibilidade direto pelo WhatsApp.
                 </p>
               </div>
             </div>
@@ -1666,7 +1666,7 @@ export function AroeiraHomeClient() {
                   <span className="text-[var(--color-terra)]">como ponto de partida</span>
                 </p>
                 <p className="mt-1 text-xs sm:text-[13px] leading-relaxed text-[var(--color-terra)]">
-                  Acesso prático à praia do bairro, ao centro e às praias do litoral norte.
+                  Acesso rápido à Praia do Perequê-Açu, ao centro e ao Litoral Norte de SP.
                 </p>
               </div>
             </div>
@@ -1789,7 +1789,7 @@ export function AroeiraHomeClient() {
                     Avaliações
                   </span>
                   <p className="mt-3.5 text-base sm:text-[18px] leading-[1.55] text-[var(--color-terra)] max-w-[30ch]">
-                    Veja o que dizem os hóspedes que já se hospedaram no Perequê-Açu. Experiências reais, nota máxima no Google.
+                    Depoimentos reais de hóspedes no Perequê-Açu. Nota máxima no Google Maps.
                   </p>
                 </div>
 
@@ -1942,7 +1942,7 @@ export function AroeiraHomeClient() {
                 </div>
                 <div className="faq-reveal lg:col-span-5 lg:pb-1">
                   <p className="text-sm sm:text-[15px] leading-relaxed text-[var(--color-terra)] max-w-[40ch] lg:ml-auto">
-                    Respostas rápidas sobre reserva direta, acomodações, estacionamento e localização no Perequê-Açu — para você viajar com tranquilidade.
+                    Respostas diretas sobre reservas no WhatsApp, estacionamento, suítes e localização em Ubatuba.
                   </p>
                 </div>
               </div>
@@ -2025,7 +2025,7 @@ export function AroeiraHomeClient() {
                   <span className="italic font-normal">Perequê-Açu.</span>
                 </h2>
                 <p className="mt-4 text-sm sm:text-[15px] text-[var(--color-terra)] leading-relaxed max-w-[42ch]">
-                  Acesso prático a pé à Praia do Perequê-Açu, mercado e lojas do bairro, mantendo a tranquilidade de uma rua residencial em Ubatuba.
+                  Rua residencial tranquila no Perequê-Açu, em Ubatuba, com acesso a pé à praia, mercado e comércio local.
                 </p>
 
                 <div className="mt-7 pt-6 border-t border-[var(--color-border)] space-y-2">

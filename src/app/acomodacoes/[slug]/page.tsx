@@ -21,11 +21,11 @@ export async function generateMetadata({
     return { title: "Acomodação | Pousada Recanto da Aroeira" };
   }
   return {
-    title: `${item.titulo} | Pousada Recanto da Aroeira — Ubatuba`,
-    description: item.descricao,
+    title: `${item.titulo} no Perequê-Açu, Ubatuba | Pousada Recanto da Aroeira`,
+    description: `${item.destaqueResumo} Estacionamento privativo, Wi-Fi gratuito e reserva direta pelo WhatsApp em Ubatuba - SP.`,
     openGraph: {
-      title: `${item.titulo} | Pousada Recanto da Aroeira`,
-      description: item.descricao,
+      title: `${item.titulo} em Ubatuba | Pousada Recanto da Aroeira`,
+      description: item.destaqueResumo,
       images: [
         {
           url: "/og-aroeira.png",

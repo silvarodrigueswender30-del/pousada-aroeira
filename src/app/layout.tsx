@@ -26,24 +26,25 @@ const jost = Jost({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
-  title: "Pousada Recanto da Aroeira | Perequê-Açu, Ubatuba - SP",
+  title: "Pousada no Perequê-Açu, Ubatuba | Pousada Recanto da Aroeira",
   description:
-    "Pousada familiar no Perequê-Açu em Ubatuba (SP). Nota 5,0 no Google. Suíte casal, suíte para até 4 pessoas e apartamento para até 10 pessoas com Wi-Fi e estacionamento privativo. Reserve direto no WhatsApp.",
+    "Pousada familiar perto da Praia do Perequê-Açu em Ubatuba - SP. Suítes para 2 e 4 pessoas e apartamento para até 10 hóspedes, com estacionamento privativo, Wi-Fi e nota 5,0 no Google. Reserve direto no WhatsApp sem taxas.",
   keywords: [
+    "Pousada no Perequê-Açu Ubatuba",
     "Pousada Recanto da Aroeira",
-    "Pousada Perequê-Açu Ubatuba",
-    "Hospedagem Perequê-Açu",
-    "Apartamento 10 pessoas Ubatuba",
-    "Suítes familiares Ubatuba",
+    "Pousada perto da praia Ubatuba",
+    "Hospedagem familiar Perequê-Açu",
+    "Apartamento para 10 pessoas Ubatuba",
+    "Pousada com estacionamento Ubatuba",
   ],
   openGraph: {
     type: "website",
     locale: "pt_BR",
     url: SITE_CONFIG.siteUrl,
     siteName: SITE_CONFIG.brandName,
-    title: "Pousada Recanto da Aroeira — Perequê-Açu, Ubatuba - SP",
+    title: "Pousada no Perequê-Açu, Ubatuba | Pousada Recanto da Aroeira",
     description:
-      "Acolhimento familiar, limpeza nota 5,0 no Google e localização prática no Perequê-Açu. Suítes para 2 e 4 pessoas e apartamento para até 10 hóspedes.",
+      "Pousada familiar perto da praia em Ubatuba com limpeza nota 5,0 no Google, estacionamento privativo e reserva direta pelo WhatsApp.",
     images: [
       {
         url: "/og-aroeira.png",
