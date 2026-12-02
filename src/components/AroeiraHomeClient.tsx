@@ -1078,7 +1078,7 @@ export function AroeiraHomeClient() {
 
             {/* LINHA 3 (auto): GRUPO INFERIOR — Mobile centralizado em pilha / Desktop com botões nos cantos e texto ao centro */}
             <div
-              className="relative z-10 w-full px-5 sm:px-6 lg:px-[4vw] flex flex-col items-center lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-end lg:gap-6 pb-[max(24px,env(safe-area-inset-bottom))] lg:pb-[max(4vh,env(safe-area-inset-bottom))]"
+              className="relative z-10 w-full px-5 sm:px-6 lg:px-[4vw] flex flex-col items-center lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-end lg:gap-6 pb-[max(44px,env(safe-area-inset-bottom))] lg:pb-[max(7.5vh,56px)]"
             >
               {/* Esquerda no desktop: Botão principal WhatsApp */}
               <div className="hero-stagger hero-stagger-4 order-2 lg:order-1 lg:justify-self-start mt-6 lg:mt-0 w-full max-w-[360px] sm:w-auto sm:max-w-none flex justify-center lg:justify-start">
